@@ -17,3 +17,5 @@ Generated JWT verification checks configured identity claims and scopes. Tenant-
 Installed adapters are explicitly trusted executable code. Permission declarations and child-process bounds do not create an OS sandbox. Run recordings require explicit content capture; pattern redaction cannot identify every secret or personal detail. Inspect any export before sharing. Frozen replay intercepts the supported model/tool paths, not arbitrary network calls in custom code.
 
 Automated tests use mock providers and local authentication fixtures. Passing tests are evidence for those paths; they do not certify provider policy compliance, a live identity-provider setup, or a production deployment.
+
+Network targets require JWT. Generation refuses Docker, Cloud Run and Azure Container Apps without it, and a generated server without JWT listens only on loopback. Do not remove those checks from an export. Set `PLATFORM_AUTH=aws-iam` only behind the AgentCore IAM endpoint. Scanner User-Agents such as `ARTEX-Assessment/1.0` are self-declared; never treat one as authorization or add it to an allowlist.
